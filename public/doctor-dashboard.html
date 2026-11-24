@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doctor Dashboard</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+    <style>
+        .dashboard-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 2rem;
+        }
+
+        .logout-btn {
+            background: #FF6B6B;
+            color: white;
+            padding: 0.8rem 1.5rem;
+            border-radius: 12px;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .card {
+            background: white;
+            padding: 2rem;
+            border-radius: 20px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="dashboard-container">
+        <header class="header">
+            <div>
+                <h1>Doctor Dashboard</h1>
+                <p>Welcome, <span id="docName">Doctor</span></p>
+            </div>
+            <a href="#" id="logoutBtn" class="logout-btn">Logout</a>
+        </header>
+
+        <div class="card">
+            <h3>Recent Activity</h3>
+            <p>No recent activity.</p>
+        </div>
+    </div>
+    <script src="js/doctor-auth.js"></script>
+    <script>
+        // Check auth on load
+        const token = localStorage.getItem('doctorToken');
+        if (!token) {
+            window.location.href = 'doctor-login.html';
+        } else {
+            document.getElementById('docName').textContent = localStorage.getItem('doctorName') || 'Doctor';
+        }
+    </script>
+</body>
+
+</html>

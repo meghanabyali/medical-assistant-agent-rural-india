@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<title>Medical Assistant - Rural India Healthcare</title>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Multi-lingual Medical Assistant for Rural India - Symptom checker with voice input support">
+    <title>Medical Assistant - Rural India Healthcare</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/styles.css">
+</head>
+
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="app-header">
+            <div class="header-content">
+                <h1 id="appTitle">Medical Assistant</h1>
+                <p id="subtitle">Healthcare Support for Rural India</p>
+            </div>
+
+            <!-- Language Selector -->
+            <div class="language-selector">
+                <label for="languageSelect" id="selectLanguageLabel">Select Language</label>
+                <select id="languageSelect" class="language-dropdown">
+                    <option value="en">English</option>
+                    <option value="kn">ಕನ್ನಡ (Kannada)</option>
+                    <option value="hi">हिंदी (Hindi)</option>
+                    <option value="ta">தமிழ் (Tamil)</option>
+                    <option value="te">తెలుగు (Telugu)</option>
+                    <option value="bn">বাংলা (Bengali)</option>
+                    <option value="mr">मराठी (Marathi)</option>
+                </select>
+            </div>
+        </header>
+
+        <!-- Navigation Tabs -->
+        <div class="tabs-container">
+            <button class="tab-btn active" id="tabSymptoms">
+                <span class="tab-icon">🩺</span> Symptom Checker
+            </button>
+            <button class="tab-btn" id="tabMedicines">
+                <span class="tab-icon">💊</span> Medicine Info
+            </button>
+            <button class="tab-btn" id="tabHelp">
+                <span class="tab-icon">🏥</span> Find Help
+            </button>
+        </div>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Chat Interface -->
+            <div id="chatContainer" class="chat-container">
+                <div class="chat-messages" id="chatMessages">
+                    <div class="message-row">
+                        <img src="/images/robot.png" alt="AI Doctor" class="chat-avatar">
+                        <div class="message bot-message">
+                            Hello! I am your AI Medical Assistant. How are you feeling today?
+                        </div>
+                    </div>
+                </div>
+                <div class="chat-input-area">
+                    <input type="text" id="chatInput" placeholder="Describe your symptoms (e.g., I have a headache...)"
+                        autocomplete="off">
+                    <button id="voiceChatBtn" class="voice-icon-btn">
+                        <svg class="mic-icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                            <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"></path>
+                            <path d="M19 10v2a7 7 0 0 1-14 0v-2"></path>
+                            <line x1="12" y1="19" x2="12" y2="23"></line>
+                            <line x1="8" y1="23" x2="16" y2="23"></line>
+                        </svg>
+                    </button>
+                    <button id="sendMessageBtn" class="send-btn">
+                        <svg class="send-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="22" y1="2" x2="11" y2="13"></line>
+                            <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Symptom Input Section (Hidden by default) -->
+            <section id="symptomSection" class="active-section hidden">
+                <div class="symptom-section">
+                    <h2 id="selectSymptomsLabel">Select Your Symptoms</h2>
+
+                    <!-- Voice Input Button -->
+                    <div class="voice-input-container">
+                        <button id="voiceInputBtn" class="voice-btn" title="Voice Input">
+                            <svg class="mic-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"></path>
+                                <path d="M19 10v2a7 7 0 0 1-14 0v-2"></path>
+                                <line x1="12" y1="19" x2="12" y2="23"></line>
+                                <line x1="8" y1="23" x2="16" y2="23"></line>
+                            </svg>
+                            <span id="voiceBtnText">Speak Symptoms</span>
+                        </button>
+                        <p id="voiceInstructions" class="voice-instructions">Click microphone and speak your symptoms
+                        </p>
+                        <p id="listeningStatus" class="listening-status hidden">Listening...</p>
+                    </div>
+
+                    <!-- Symptom Checkboxes -->
+                    <div id="symptomsList" class="symptoms-grid"></div>
+
+                    <!-- Analyze Button -->
+                    <button id="analyzeBtn" class="analyze-btn">
+                        <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                            <path d="M9 11l3 3L22 4"></path>
+                            <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path>
+                        </svg>
+                        <span id="analyzeBtnText">Analyze Symptoms</span>
+                    </button>
+                </div>
+            </section>
+
+            <!-- Results Section -->
+            <section id="resultsSection" class="results-section hidden">
+                <div class="results-header">
+                    <h2 id="resultsTitle">Analysis Results</h2>
+                    <button id="speakResultsBtn" class="voice-btn-sm" title="Listen to results">
+                        <span id="speakBtnIcon">🔊</span>
+                        <span id="speakBtnText">Listen</span>
+                    </button>
+                </div>
+
+                <div id="resultsContainer"></div>
+
+                <!-- Disclaimer -->
+                <div class="disclaimer">
+                    <svg class="disclaimer-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <line x1="12" y1="8" x2="12" y2="12"></line>
+                        <line x1="12" y1="16" x2="12.01" y2="16"></line>
+                    </svg>
+                    <div>
+                        <strong id="disclaimerTitle">Disclaimer</strong>
+                        <p id="disclaimerText"></p>
+                    </div>
+                </div>
+            </section>
+
+
+            <!-- Medicine Info Section -->
+            <section id="medicineSection" class="hidden">
+                <div class="medicine-search-container">
+                    <h2 id="medicineSearchTitle">Search Medicine</h2>
+                    <div class="search-box">
+                        <input type="text" id="medicineSearchInput" placeholder="Search medicine (e.g. Paracetamol)">
+                        <button id="voiceMedicineBtn" class="voice-icon-btn" title="Voice Search">
+                            <svg class="mic-icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"></path>
+                                <path d="M19 10v2a7 7 0 0 1-14 0v-2"></path>
+                                <line x1="12" y1="19" x2="12" y2="23"></line>
+                                <line x1="8" y1="23" x2="16" y2="23"></line>
+                            </svg>
+                        </button>
+                        <button id="medicineSearchBtn" class="search-btn">
+                            <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                <circle cx="11" cy="11" r="8"></circle>
+                                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                            </svg>
+                            <span id="searchBtnText">Search</span>
+                        </button>
+                    </div>
+                    <p id="medListeningStatus" class="listening-status hidden">Listening...</p>
+                </div>
+
+                <div id="medicineResults" class="medicine-results"></div>
+            </section>
+
+            <!-- New Help Section -->
+            <section id="helpSection" class="hidden">
+                <div class="emergency-container">
+                    <h2 id="emergencyTitle" class="emergency-header">Emergency Support</h2>
+                    <a href="tel:108" class="emergency-call-btn">
+                        <span class="pulse-ring"></span>
+                        <span class="emergency-icon">🚑</span>
+                        <span id="callAmbulanceText">Call 108 Ambulance</span>
+                    </a>
+                </div>
+
+                <!-- Doctor Connect Section -->
+
+
+                <div class="services-container">
+                    <h2 id="nearbyServicesTitle">Nearby Healthcare Services</h2>
+                    <p id="locationStatus" class="location-status">Click below to find services near you</p>
+
+                    <div class="services-grid">
+                        <button class="service-card-btn" onclick="findNearby('phc')">
+                            <span class="service-icon">🏥</span>
+                            <span id="btnPHC">Primary Health Center</span>
+                        </button>
+                        <button class="service-card-btn" onclick="findNearby('hospital')">
+                            <span class="service-icon">🏨</span>
+                            <span id="btnGovtHospital">Govt Hospital</span>
+                        </button>
+                        <button class="service-card-btn" onclick="findNearby('clinic')">
+                            <span class="service-icon">🩺</span>
+                            <span id="btnPrivateClinic">Private Clinic</span>
+                        </button>
+                    </div>
+
+                    <div id="locationResultContainer" class="hidden"></div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="/js/app.js"></script>
+</body>
+
+</html>

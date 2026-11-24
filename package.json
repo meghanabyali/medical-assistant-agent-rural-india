@@ -1,0 +1,25 @@
+{
+  "name": "medical-assistant-rural-india",
+  "version": "1.0.0",
+  "description": "Multi-lingual medical assistant for rural India with symptom analysis and recommendations",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "medical",
+    "healthcare",
+    "rural-india",
+    "multi-language",
+    "symptom-checker"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "jsonwebtoken": "^9.0.3"
+  }
+}

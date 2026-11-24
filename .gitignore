@@ -1,0 +1,38 @@
+
+# Dependencies
+node_modules/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Runtime files
+pids/
+*.pid
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Private medical and patient data
+uploads/
+patient_data/
+private_data/
+
+# Generated files
+coverage/
+dist/
+build/
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/

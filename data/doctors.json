@@ -1,0 +1,18 @@
+[
+    {
+        "id": "doc_001",
+        "name": "Dr. Smith",
+        "username": "admin",
+        "password": "$2b$10$TuEUFqQ.SN7hHvPMBYq0fOVU.dgccaoZ7vDrc3Ug7yDJCMp2o9Jai",
+        "specialization": "General Physician"
+    }
+]
+# Credentials and certificates
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# Environment files
+.env.local
+.env.production

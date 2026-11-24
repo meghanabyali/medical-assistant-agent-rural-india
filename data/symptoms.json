@@ -1,0 +1,240 @@
+[
+    {
+        "id": "fever",
+        "name": "Fever",
+        "severity": "medium",
+        "translations": {
+            "en": "Fever",
+            "hi": "बुखार",
+            "ta": "காய்ச்சல்",
+            "te": "జ్వరం",
+            "bn": "জ্বর",
+            "mr": "ताप",
+            "kn": "ಜ್ವರ"
+        }
+    },
+    {
+        "id": "cough",
+        "name": "Cough",
+        "severity": "low",
+        "translations": {
+            "en": "Cough",
+            "hi": "खांसी",
+            "ta": "இருமல்",
+            "te": "దగ్గు",
+            "bn": "কাশি",
+            "mr": "खोकला",
+            "kn": "ಕೆಮ್ಮು"
+        }
+    },
+    {
+        "id": "cold",
+        "name": "Cold/Runny Nose",
+        "severity": "low",
+        "translations": {
+            "en": "Cold/Runny Nose",
+            "hi": "सर्दी/नाक बहना",
+            "ta": "சளி",
+            "te": "జలుబు",
+            "bn": "ঠান্ডা",
+            "mr": "सर्दी",
+            "kn": "ಶೀತ"
+        }
+    },
+    {
+        "id": "headache",
+        "name": "Headache",
+        "severity": "medium",
+        "translations": {
+            "en": "Headache",
+            "hi": "सिरदर्द",
+            "ta": "தலைவலி",
+            "te": "తలనొప్పి",
+            "bn": "মাথাব্যথা",
+            "mr": "डोकेदुखी",
+            "kn": "ತಲೆನೋವು"
+        }
+    },
+    {
+        "id": "bodyache",
+        "name": "Body Ache",
+        "severity": "medium",
+        "translations": {
+            "en": "Body Ache",
+            "hi": "शरीर में दर्द",
+            "ta": "உடல் வலி",
+            "te": "శరీర నొప్పి",
+            "bn": "শরীর ব্যথা",
+            "mr": "शरीर दुखणे",
+            "kn": "ದೇಹ ನೋವು"
+        }
+    },
+    {
+        "id": "sore_throat",
+        "name": "Sore Throat",
+        "severity": "low",
+        "translations": {
+            "en": "Sore Throat",
+            "hi": "गले में खराश",
+            "ta": "தொண்டை வலி",
+            "te": "గొంతు నొప్పి",
+            "bn": "গলা ব্যথা",
+            "mr": "घसा खवखवणे",
+            "kn": "ಗಂಟಲು ನೋವು"
+        }
+    },
+    {
+        "id": "diarrhea",
+        "name": "Diarrhea",
+        "severity": "high",
+        "translations": {
+            "en": "Diarrhea",
+            "hi": "दस्त",
+            "ta": "வயிற்றுப்போக்கு",
+            "te": "విరేచనాలు",
+            "bn": "ডায়রিয়া",
+            "mr": "अतिसार",
+            "kn": "ಅತಿಸಾರ"
+        }
+    },
+    {
+        "id": "vomiting",
+        "name": "Vomiting",
+        "severity": "high",
+        "translations": {
+            "en": "Vomiting",
+            "hi": "उल्टी",
+            "ta": "வாந்தி",
+            "te": "వాంతులు",
+            "bn": "বমি",
+            "mr": "उलट्या",
+            "kn": "ವಾಂತಿ"
+        }
+    },
+    {
+        "id": "stomach_pain",
+        "name": "Stomach Pain",
+        "severity": "medium",
+        "translations": {
+            "en": "Stomach Pain",
+            "hi": "पेट दर्द",
+            "ta": "வயிற்று வலி",
+            "te": "కడుపు నొప్పి",
+            "bn": "পেট ব্যথা",
+            "mr": "पोट दुखणे",
+            "kn": "ಹೊಟ್ಟೆ ನೋವು"
+        }
+    },
+    {
+        "id": "skin_rash",
+        "name": "Skin Rash",
+        "severity": "medium",
+        "translations": {
+            "en": "Skin Rash",
+            "hi": "त्वचा पर चकत्ते",
+            "ta": "தோல் தடிப்பு",
+            "te": "చర్మం పై దద్దుర్లు",
+            "bn": "চর্মরোগ",
+            "mr": "त्वचेवर पुरळ",
+            "kn": "ಚರ್ಮದ ರಾಶ್"
+        }
+    },
+    {
+        "id": "fatigue",
+        "name": "Fatigue/Weakness",
+        "severity": "low",
+        "translations": {
+            "en": "Fatigue/Weakness",
+            "hi": "थकान",
+            "ta": "சோர்வு",
+            "te": "అలసట",
+            "bn": "ক্লান্তি",
+            "mr": "थकवा",
+            "kn": "ಆಯಾಸ"
+        }
+    },
+    {
+        "id": "difficulty_breathing",
+        "name": "Difficulty Breathing",
+        "severity": "high",
+        "translations": {
+            "en": "Difficulty Breathing",
+            "hi": "सांस लेने में कठिनाई",
+            "ta": "மூச்சுத் திணறல்",
+            "te": "శ్వాస తీసుకోవడంలో ఇబ్బంది",
+            "bn": "শ্বাসকষ্ট",
+            "mr": "श्वास घेण्यात अडचण",
+            "kn": "ಉಸಿರಾಟದ ತೊಂದರೆ"
+        }
+    },
+    {
+        "id": "chest_pain",
+        "name": "Chest Pain",
+        "severity": "high",
+        "translations": {
+            "en": "Chest Pain",
+            "hi": "छाती में दर्द",
+            "ta": "மார்பு வலி",
+            "te": "ఛాతీ నొప్పి",
+            "bn": "বুকে ব্যথা",
+            "mr": "छातीत दुखणे",
+            "kn": "ಎದೆ ನೋವು"
+        }
+    },
+    {
+        "id": "dizziness",
+        "name": "Dizziness",
+        "severity": "medium",
+        "translations": {
+            "en": "Dizziness",
+            "hi": "चक्कर आना",
+            "ta": "தலைசுற்றல்",
+            "te": "తల తిరగడం",
+            "bn": "মাথা ঘোরা",
+            "mr": "चक्कर येणे",
+            "kn": "ತಲೆತಿರುಗುವುದು"
+        }
+    },
+    {
+        "id": "loss_appetite",
+        "name": "Loss of Appetite",
+        "severity": "low",
+        "translations": {
+            "en": "Loss of Appetite",
+            "hi": "भूख न लगना",
+            "ta": "பசியின்மை",
+            "te": "ఆకలి లేకపోవడం",
+            "bn": "ক্ষুধামান্দ্য",
+            "mr": "भूक नसणे",
+            "kn": "ಹಸಿವು ಕಡಿಮೆ"
+        }
+    },
+    {
+        "id": "nausea",
+        "name": "Nausea",
+        "severity": "medium",
+        "translations": {
+            "en": "Nausea",
+            "hi": "जी मिचलाना",
+            "ta": "குமட்டல்",
+            "te": "వికారం",
+            "bn": "বমি বমি ভাব",
+            "mr": "मळमळ",
+            "kn": "ವಾಕರಿಕೆ"
+        }
+    },
+    {
+        "id": "sensitivity_to_light",
+        "name": "Sensitivity to Light",
+        "severity": "medium",
+        "translations": {
+            "en": "Sensitivity to Light",
+            "hi": "प्रकाश के प्रति संवेदनशीलता",
+            "ta": "ஒளி கூச்சம்",
+            "te": "కాంతి సున్నితత్వం",
+            "bn": "আলোর প্রতি সংবেদনশীলতা",
+            "mr": "प्रकाशाची संवेदनशीलता",
+            "kn": "ಬೆಳಕಿನ ಸಂವೇದನೆ"
+        }
+    }
+]
